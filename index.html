@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .car{
+            position: relative;
+            width: 600px;
+            height: 350px;
+            /* border: 1px dashed black; */
+            animation-name: drive;
+            animation-duration: 5s;
+            /* animation-delay: 2s; */
+            animation-timing-function: ease-in-out;
+        }
+        .top{
+            position: absolute;
+            width: 100px;
+            height: 50px;
+            background-color: rgb(202, 127, 139);
+            bottom: 150px;
+            left: 100px;
+        }
+        .kuzov{
+            position: absolute;
+            width: 225px;
+            height: 100px;
+            background-color: pink;
+            bottom: 50px;
+            left: 50px;
+        }
+        .gun{
+            position: absolute;
+            width: 150px;
+            height: 15px;
+            background-color: rgb(166, 42, 166);
+            bottom: 170px;
+            left: 200px;
+        }
+        .wheel{
+            position: absolute;
+            width: 55px;
+            height: 55px;
+            background-color: black;
+            border-radius: 50%;
+            bottom: -35px;
+        }
+        .wheel-1{
+            left: 25px;
+        }
+        .wheel-2{
+            left: 80px;
+        }
+        .wheel-3{
+            left: 135px;
+        }
+        .wheel-4{
+            left: 190px;
+        }
+        .wheel-5{
+            left: -30px;
+        }
+        .oval {
+            position: absolute;
+            width: 275px;
+            height: 55px;
+            border: 10px solid black;
+            border-radius: 25%;
+            bottom: 5px;
+            left: 10px;
+        }
+        @keyframes drive{
+            from{
+                left: -350px;
+            }
+            to{
+                left: 1000px;
+            }
+        }
+        /* .background{
+            display: flexbox;
+            position: fixed;
+            width: 15000px;
+            height: 600px;
+            background-color: green;
+            bottom: -300px;
+            left: 0px;
+        } */
+    </style>
+</head>
+<body>
+    <!-- <div class="background"></div> -->
+    <div class="car">
+        <div class="gun"></div>
+        <div class="top">
+        </div>
+        <div class="kuzov">
+            <div class="wheel wheel-1"></div>
+            <div class="wheel wheel-2"></div>
+            <div class="wheel wheel-3"></div>
+            <div class="wheel wheel-4"></div>
+            <div class="wheel wheel-5"></div>
+        </div>
+        <div class="oval"></div>
+    </div>
+</body>
+</html>
